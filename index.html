@@ -3,83 +3,79 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Kelly Eventing | Photo booth and event equipment hire</title>
-<meta name="description" content="Kelly Eventing offers vintage-style photo booth hire with instant prints, plus event equipment hire.">
+<title>Kelly Eventing | Photo booth and glamping tent hire in Brighton</title>
+<meta name="description" content="Kelly Eventing is a Brighton-based business offering vintage-style photo booth hire, wedding packages and glamping tent hire.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-  :root {
-    --paper: #f2f4f1;
-    --green: #153b35;
-    --brass: #c9993a;
-    --ink: #1d2523;
-    --line: #cfd6d1;
-  }
+  :root { --paper:#f2f4f1; --green:#153b35; --brass:#c9993a; --ink:#1d2523; --line:#cfd6d1; }
   * { box-sizing: border-box; }
   html { scroll-behavior: smooth; }
   @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
-  body {
-    margin: 0; background: var(--paper); color: var(--ink);
-    font-family: "Work Sans", Arial, sans-serif; line-height: 1.65; font-size: 1.05rem;
-  }
-  h1, h2, h3 { font-family: "DM Serif Display", Georgia, serif; font-weight: 400; line-height: 1.1; margin: 0 0 .5em; }
-  a { color: inherit; }
-  a:focus-visible, button:focus-visible { outline: 3px solid var(--brass); outline-offset: 3px; }
-  .wrap { max-width: 1040px; margin: 0 auto; padding: 0 24px; }
+  body { margin:0; background:var(--paper); color:var(--ink); font-family:"Work Sans",Arial,sans-serif; line-height:1.65; font-size:1.05rem; }
+  h1,h2,h3 { font-family:"DM Serif Display",Georgia,serif; font-weight:400; line-height:1.1; margin:0 0 .5em; }
+  a { color:inherit; }
+  a:focus-visible { outline:3px solid var(--brass); outline-offset:3px; }
+  .wrap { max-width:1040px; margin:0 auto; padding:0 24px; }
+  .lead { max-width:36em; }
 
-  header { background: var(--green); color: var(--paper); }
-  nav { display: flex; justify-content: space-between; align-items: center; padding: 18px 0; flex-wrap: wrap; gap: 12px; }
-  .logo { font-family: "DM Serif Display", Georgia, serif; font-size: 1.4rem; text-decoration: none; }
-  nav ul { list-style: none; display: flex; gap: 24px; margin: 0; padding: 0; }
-  nav a { text-decoration: none; }
-  nav ul a:hover { color: var(--brass); }
+  header { background:var(--green); color:var(--paper); }
+  nav { display:flex; justify-content:space-between; align-items:center; padding:18px 0; flex-wrap:wrap; gap:12px; }
+  .logo { font-family:"DM Serif Display",Georgia,serif; font-size:1.4rem; text-decoration:none; }
+  nav ul { list-style:none; display:flex; gap:24px; margin:0; padding:0; }
+  nav a { text-decoration:none; }
+  nav ul a:hover { color:var(--brass); }
 
-  .hero { display: grid; grid-template-columns: 1.3fr 1fr; gap: 48px; align-items: center; padding: 56px 0 72px; }
-  .hero h1 { font-size: clamp(2.6rem, 6vw, 4.4rem); }
-  .hero p { max-width: 34em; color: #d5dfda; }
-  .btn {
-    display: inline-block; background: var(--brass); color: var(--green); font-weight: 600;
-    padding: 14px 26px; text-decoration: none; margin-top: 12px;
-  }
-  .btn:hover { background: #dcae4e; }
+  .hero { display:grid; grid-template-columns:1.3fr 1fr; gap:48px; align-items:center; padding:56px 0 72px; }
+  .hero h1 { font-size:clamp(2.6rem,6vw,4.4rem); }
+  .hero p { max-width:34em; color:#d5dfda; }
+  .btn { display:inline-block; background:var(--brass); color:var(--green); font-weight:600; padding:14px 26px; text-decoration:none; margin-top:12px; }
+  .btn:hover { background:#dcae4e; }
 
-  /* Photo strip: the one memorable element */
-  .strip {
-    background: #fbfaf6; padding: 14px 14px 36px; width: 180px; margin: 0 auto;
-    transform: rotate(3deg); box-shadow: 0 14px 30px rgba(0,0,0,.35);
-  }
-  .frame { aspect-ratio: 4 / 3; margin-bottom: 10px; background: var(--green); }
-  .frame:nth-child(1) { background: #3d6b62; }
-  .frame:nth-child(2) { background: #8a6b2a; }
-  .frame:nth-child(3) { background: #2a5149; }
-  .frame:nth-child(4) { background: #b58a33; margin-bottom: 0; }
-  .strip small { display: block; text-align: center; margin-top: 14px; font-family: "DM Serif Display", Georgia, serif; color: var(--green); }
+  .strip { background:#fbfaf6; padding:14px 14px 36px; width:180px; margin:0 auto; transform:rotate(3deg); box-shadow:0 14px 30px rgba(0,0,0,.35); }
+  .frame { aspect-ratio:4/3; margin-bottom:10px; background:#3d6b62; }
+  .frame:nth-child(2) { background:#8a6b2a; }
+  .frame:nth-child(3) { background:#2a5149; }
+  .frame:nth-child(4) { background:#b58a33; margin-bottom:0; }
+  .strip small { display:block; text-align:center; margin-top:14px; font-family:"DM Serif Display",Georgia,serif; color:var(--green); }
 
-  section { padding: 72px 0; }
-  section h2 { font-size: clamp(2rem, 4vw, 2.8rem); color: var(--green); }
-  .split { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; }
-  .lead { max-width: 36em; }
-  .facts { list-style: none; padding: 0; margin: 0; border-top: 2px solid var(--green); }
-  .facts li { padding: 14px 0; border-bottom: 1px solid var(--line); }
-  .facts strong { display: block; color: var(--green); }
+  section { padding:72px 0; }
+  section h2 { font-size:clamp(2rem,4vw,2.8rem); color:var(--green); }
 
-  .hire { background: #e6ebe7; }
-  .items { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0 48px; margin-top: 28px; }
-  .items div { padding: 16px 0; border-top: 1px solid var(--line); }
-  .items h3 { font-size: 1.3rem; color: var(--green); margin-bottom: .2em; }
-  .items p { margin: 0; }
-  .note { margin-top: 28px; }
+  .packages { display:grid; grid-template-columns:1fr 1.25fr; gap:32px; margin-top:36px; align-items:start; }
+  .pkg { padding:32px; border:2px solid var(--green); }
+  .pkg h3 { font-size:1.9rem; margin-bottom:.2em; }
+  .price { font-family:"DM Serif Display",Georgia,serif; font-size:2.4rem; margin:.1em 0 .4em; }
+  .price span { font-family:"Work Sans",Arial,sans-serif; font-size:.95rem; }
+  .pkg ul { margin:16px 0 0; padding:0; list-style:none; }
+  .pkg li { padding:11px 0; border-top:1px solid var(--line); }
+  .pkg.wedding { background:var(--green); color:var(--paper); }
+  .pkg.wedding h3, .pkg.wedding .price { color:var(--brass); }
+  .pkg.wedding li { border-top-color:#2c5750; }
+  .pkg.wedding .btn { margin-top:20px; }
+  .pkg:not(.wedding) .btn { background:var(--green); color:var(--paper); margin-top:20px; }
+  .pkg:not(.wedding) .btn:hover { background:#1f524a; }
+  .includes { margin-top:28px; max-width:44em; }
 
-  .contact { background: var(--green); color: var(--paper); }
-  .contact h2 { color: var(--paper); }
-  footer { background: var(--green); color: #a9bab4; padding: 24px 0; font-size: .9rem; border-top: 1px solid #2c5750; }
+  .hire { background:#e6ebe7; }
+  .tent { display:grid; grid-template-columns:1fr 1fr; gap:48px; margin-top:32px; border-top:2px solid var(--green); padding-top:28px; }
+  .tent h3 { font-size:1.9rem; color:var(--green); }
+  .tent .price { color:var(--green); }
+  .tent ul { margin:0; padding:0; list-style:none; }
+  .tent li { padding:11px 0; border-bottom:1px solid var(--line); }
+  .tent li:first-child { padding-top:0; }
 
-  @media (max-width: 760px) {
-    .hero, .split, .items { grid-template-columns: 1fr; }
-    .hero { padding-top: 32px; }
-    .strip { order: -1; width: 150px; }
-    section { padding: 52px 0; }
+  .contact { background:var(--green); color:var(--paper); }
+  .contact h2 { color:var(--paper); }
+  footer { background:var(--green); color:#a9bab4; padding:24px 0; font-size:.9rem; border-top:1px solid #2c5750; }
+
+  @media (max-width:760px) {
+    .hero,.packages,.tent { grid-template-columns:1fr; }
+    .hero { padding-top:32px; }
+    .strip { order:-1; width:150px; }
+    section { padding:52px 0; }
+    .pkg { padding:24px; }
   }
 </style>
 </head>
@@ -97,8 +93,8 @@
     </nav>
     <div class="hero" id="top">
       <div>
-        <h1>Hire a photo booth that prints in seconds.</h1>
-        <p>Kelly Eventing supplies a vintage-style photo booth and the equipment to run your event, for weddings, parties and celebrations.</p>
+        <h1>Photo booth and glamping hire in Brighton.</h1>
+        <p>A Brighton-based business offering a vintage-style photo booth, a wedding package guests will keep coming back to, and glamping tents for your event.</p>
         <a class="btn" href="#contact">Ask about your date</a>
       </div>
       <div class="strip" aria-hidden="true">
@@ -111,41 +107,63 @@
 
 <main>
   <section id="photobooth">
-    <div class="wrap split">
-      <div>
-        <h2>Photo booth hire</h2>
-        <p class="lead">A hand-built wooden booth with a real camera and flash, so photos look sharp even late in the evening. Guests take a picture on the touchscreen, then print it, email it or share it online.</p>
-        <p class="lead">Prints come out of a slot on the side within moments, so nobody waits around while the party carries on.</p>
-        <a class="btn" href="#contact">Check availability</a>
+    <div class="wrap">
+      <h2>Photo booth hire</h2>
+      <p class="lead">A hand-built wooden booth with a real camera and flash. Hire it on its own, or choose the wedding package for the full experience.</p>
+
+      <div class="packages">
+        <!-- EDIT: replace £XXX with your real prices -->
+        <div class="pkg">
+          <h3>Booth only</h3>
+          <div class="price">£XXX <span>per event</span></div>
+          <p>The booth on its own, for weddings, parties and celebrations.</p>
+          <ul>
+            <li>Vintage-style wooden photo booth</li>
+            <li>Instant prints for your guests</li>
+            <li>Digital sharing by email or social media</li>
+          </ul>
+          <a class="btn" href="#contact">Enquire</a>
+        </div>
+
+        <div class="pkg wedding">
+          <h3>Wedding package</h3>
+          <div class="price">£XXX <span>per wedding</span></div>
+          <p>Everything in the booth hire, plus ways for guests to leave a memory all day.</p>
+          <ul>
+            <li><strong>Polaroid camera on every table</strong>, so guests capture the moments between the speeches</li>
+            <li><strong>Guest book</strong> to pin the prints into, with space for guests to add comments</li>
+            <li><strong>Video messages</strong> recorded in the booth and saved to a folder that opens one year later</li>
+            <li>The vintage photo booth with instant prints</li>
+          </ul>
+          <a class="btn" href="#contact">Enquire about your wedding</a>
+        </div>
       </div>
-      <ul class="facts">
-        <li><strong>Vintage look</strong>Wooden case that suits weddings and themed parties.</li>
-        <li><strong>Fast prints</strong>Professional-quality photo prints, ready quickly.</li>
-        <li><strong>Reliable all night</strong>Mains-powered camera and cooled internals, so it keeps going.</li>
-        <li><strong>Digital sharing</strong>Guests can email or share photos straight from the screen.</li>
-      </ul>
     </div>
   </section>
 
   <section class="hire" id="equipment">
     <div class="wrap">
       <h2>Event equipment hire</h2>
-      <p class="lead">Hire what you need for your event, from a single item to a full set-up.</p>
-      <!-- EDIT: replace these example items with what you actually hire out -->
-      <div class="items">
-        <div><h3>Tables and chairs</h3><p>Seating for dinners, receptions and parties.</p></div>
-        <div><h3>Lighting</h3><p>Festoon lights, uplighters and ambient lighting.</p></div>
-        <div><h3>Sound</h3><p>Speakers and microphones for speeches and music.</p></div>
-        <div><h3>Décor and props</h3><p>Backdrops, signs and finishing touches.</p></div>
+      <p class="lead">Hire equipment for your event, delivered and set up by us in and around Brighton.</p>
+      <!-- EDIT: add more items here as you grow your range -->
+      <div class="tent">
+        <div>
+          <h3>Glamping tents</h3>
+          <div class="price">£100 <span>per day</span></div>
+        </div>
+        <ul>
+          <li>Set up included</li>
+          <li>Collection included</li>
+          <li>Ideal for weddings, birthdays and garden parties</li>
+        </ul>
       </div>
-      <p class="note">Don't see what you need? Ask, and we'll tell you what's available.</p>
     </div>
   </section>
 
   <section class="contact" id="contact">
     <div class="wrap">
       <h2>Get in touch</h2>
-      <p class="lead">Tell us your date, location and what you'd like to hire, and we'll reply with availability and a quote.</p>
+      <p class="lead">Tell us your date, location and what you'd like to hire, and we'll reply with availability.</p>
       <!-- EDIT: put your real email address in both places below -->
       <a class="btn" href="mailto:joekelly@mail.com?subject=Hire%20enquiry">joekelly@mail.com</a>
     </div>
@@ -153,7 +171,7 @@
 </main>
 
 <footer>
-  <div class="wrap">&copy; <span id="y">2026</span> Kelly Eventing</div>
+  <div class="wrap">&copy; <span id="y">2026</span> Kelly Eventing &middot; Brighton, East Sussex</div>
 </footer>
 
 <script>document.getElementById("y").textContent = new Date().getFullYear();</script>
