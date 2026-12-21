@@ -25,6 +25,10 @@ nav .cta:hover { background:var(--brass); color:var(--green); }
 .hero figure { margin:0; position:relative; background:var(--deep); box-shadow:18px 18px 0 var(--brass); }
 .hero img { display:block; width:100%; aspect-ratio:4/3.2; object-fit:cover; }
 .hero figcaption { position:absolute; left:0; bottom:0; background:var(--green); color:var(--paper); padding:8px 16px; font-size:.85rem; }
+.home-header { background:linear-gradient(90deg,rgba(15,43,39,.9) 0%,rgba(15,43,39,.72) 42%,rgba(15,43,39,.12) 100%),url("sunset-brighton.jpg") center 80%/cover no-repeat var(--green); }
+.hero.single { grid-template-columns:1fr; min-height:min(78vh,720px); align-content:center; padding:72px 0 96px; }
+.hero.single > div { max-width:640px; }
+.hero.single h1 { text-shadow:0 2px 24px rgba(0,0,0,.35); }
 .pagehead { padding:40px 0 72px; }
 .pagehead h1 { font-size:clamp(2.6rem,5.5vw,4rem); margin-bottom:.3em; }
 .pagehead p { max-width:36em; color:#d5dfda; margin:0; }
@@ -132,4 +136,6 @@ footer { background:var(--deep); color:#a9bab4; padding:24px 0; font-size:.9rem;
   .sizes { grid-template-columns:1fr; }
   .contact-grid { gap:40px; }
   nav ul { gap:18px; }
+  .home-header { background:linear-gradient(rgba(15,43,39,.82),rgba(15,43,39,.7)),url("sunset-brighton.jpg") center 78%/cover no-repeat var(--green); }
+  .hero.single { min-height:68vh; padding:40px 0 72px; }
 }
